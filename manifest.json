@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "labo-foto",
+      "name": "Labo Foto",
+      "package": "com.labofoto.app",
+      "versionName": "7.98.0.1001971222",
+      "versionCode": 52589059,
+      "description": "Aplikasi Labo Foto untuk katalog LaboHub.",
+      "icon": "",
+      "downloadUrl": "https://github.com/labohubo/labohub-katalog/releases/download/Labo-Foto-1.0/Labo.Foto_v1.0.apk",
+      "sizeBytes": 234172275,
+      "sha256": "9d9fc5b0b9c19a12ce80a2e85dbfd60f0f469ba6ffafabf869406c356a55989e",
+      "required": false
+    }
+  ]
+}
