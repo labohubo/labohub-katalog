@@ -1,18 +1,18 @@
 {
-  "version": 1,
   "apps": [
     {
+      "description": "",
+      "downloadUrl": "https://github.com/labohubo/labohub-katalog/releases/download/Labo-Foto-2.0/Labo.Foto.v2.0.apk",
+      "icon": "https://raw.githubusercontent.com/labohubo/labohub-katalog/main/icons/labo-foto.png",
       "id": "labo-foto",
       "name": "Labo Foto",
-      "package": "com.labofoto.app",
-      "versionName": "7.98.0.1001971222",
-      "versionCode": 52589059,
-      "description": "",
-      "icon": "https://raw.githubusercontent.com/labohubo/labohub-katalog/main/icons/labo-foto.png",
-      "downloadUrl": "https://github.com/labohubo/labohub-katalog/releases/download/Labo-Foto-1.0/Labo.Foto_v1.0.apk",
-      "sizeBytes": 234172275,
-      "sha256": "9d9fc5b0b9c19a12ce80a2e85dbfd60f0f469ba6ffafabf869406c356a55989e",
-      "required": false
+      "package": "com.labo.foto.app",
+      "required": false,
+      "sha256": "3fc86490a1f4770d64c648b138a7b10327554ab5fde3aa6dff9e5fb48a52d405",
+      "sizeBytes": 227701298,
+      "versionCode": 52721946,
+      "versionName": "8.2.1.1030128190"
     }
-  ]
+  ],
+  "version": 1
 }
